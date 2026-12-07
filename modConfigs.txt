@@ -11,6 +11,7 @@ ZJing,艾斯卡诺,ff69b4,年年景不改;
 Dkoutstei,人神Hitogami,,喵;
 SwanRequiem,天鹅挽歌,FF8C94;
 Moluan,貊鸾,33FFFF;
+Fengnight,小綠綠綠,008000;
 suishang,宏,C0C0C0,;
 Wo_ZiBuxiu,猪猪,160059,忧郁的猪猪王;
 xiao_qing_yi,小青衣,6BC6C7;
