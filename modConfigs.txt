@@ -17,6 +17,7 @@ suishang,宏,C0C0C0,;
 Wo_ZiBuxiu,猪猪,160059,忧郁的猪猪王;
 xiao_qing_yi,小青衣,6BC6C7;
 ysansize,鳕鱼昂,8a2be2;
+Uu_SALAs_uU,凉皮,87CEEB;
 hjhsgfc,佳,87CEEB,;
 Yezi_god,椰子_God,FFD700;
 ninghaoch,东海帝皇,00ffff;
