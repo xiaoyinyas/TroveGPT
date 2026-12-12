@@ -581,7 +581,7 @@ isdwasdwa,鸣人,ff7f00,;
 681888,陆捌,009900,;
 xuecanchen,雪,dd00ff,;
 _Rainy,冬雨_Rainy,feb4f8,;
-Yu_qiovo,Yuqi大基把,,;
+Yu_qiovo,瑜琦,,;
 linlangqianxia,琳琅千夏,,;
 demonxh,小黑,,;
 shangwuyu,蝴蝶,,;
