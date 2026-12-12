@@ -9,6 +9,7 @@ LitteGhost,尸鬼,bc13fe;
 QIngYuze,清泽,33FFFF;
 ZJing,艾斯卡诺,ff69b4,年年景不改;
 Dkoutstei,人神Hitogami,,喵;
+_Kometa_,孤舟,,SV会长;
 Amantibejing,婕l,ffb6c1,;
 SwanRequiem,天鹅挽歌,FF8C94;
 Moluan,貊鸾,33FFFF;
