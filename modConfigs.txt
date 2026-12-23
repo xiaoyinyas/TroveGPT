@@ -17,6 +17,7 @@ SwanRequiem,天鹅挽歌,FF8C94;
 Moluan,貊鸾,33FFFF;
 UmbrellaBearer,TilkT问心,00ffff;
 Fengnight,小綠綠綠,008000;
+Moonquakes,绘梨衣,00eef7;
 suishang,宏,C0C0C0,;
 Wo_ZiBuxiu,猪猪,160059,忧郁的猪猪王;
 susuO_O,苏苏,ff99cc;
