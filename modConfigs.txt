@@ -14,6 +14,7 @@ Dkoutstei,人神Hitogami,,喵;
 _Kometa_,孤舟,,SV会长;
 Amantibejing,婕l,ffb6c1,;
 SwanRequiem,天鹅挽歌,FF8C94;
+sfazsf,雪,,;
 Moluan,貊鸾,33FFFF;
 UmbrellaBearer,TilkT问心,00ffff;
 Fengnight,小綠綠綠,008000;
