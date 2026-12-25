@@ -20,6 +20,7 @@ Amantibejing,婕l,ffb6c1,;
 SwanRequiem,天鹅挽歌,FF8C94;
 sfazsf,雪,,;
 Moluan,貊鸾,33FFFF;
+Kelie0,克烈,ff0000;
 UmbrellaBearer,TilkT问心,00ffff;
 Fengnight,小綠綠綠,008000;
 Moonquakes,绘梨衣,00eef7;
