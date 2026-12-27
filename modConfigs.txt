@@ -16,7 +16,7 @@ YiDiuOVO,茶道萧雪柳白江,ff6699;
 _Kometa_,孤舟,,SV会长;
 HQZQWF,Femboy,,;
 xianOvO,仙生,,;
-mechanical2,蔡徐坤,random;
+mechanical12,蔡徐坤,random;
 Amantibejing,婕l,ffb6c1,;
 SwanRequiem,天鹅挽歌,FF8C94;
 sfazsf,雪,,;
