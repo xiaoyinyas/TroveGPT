@@ -260,7 +260,7 @@ Rsrec,暮雨,0000ff,;
 jinmuY,云云云云云胡,,;
 YIQINGSHI,(大爱盟)情诗,F9DC24,;
 Az1974,(血翼魔教教主)古月方源,FF0000,;
-_kometa_,孤舟,,EH会长;
+_kometa_,孤舟,,SV会长;
 _zhi_jiu_,执旧,8A2BE2,携紫渡长夜;
 yun_mian,云眠,00ffff,;
 yun_ann,云熙,00ffff,;
