@@ -14,6 +14,7 @@ Dkoutstei,人神Hitogami,,喵;
 Uu_SALAs_uU,男生宝藏世界伤感id,random;
 KcBless,涵涵,cc99ff,懒;
 YS1IN,SL会长,99CCFF;
+Zuogo,期许,FFC0CB;
 cunkou,男生宝藏世界忧郁id,random;
 underneathc,果汁,ffaa33;
 YiDiuOVO,茶道萧雪柳白江,ff6699;
